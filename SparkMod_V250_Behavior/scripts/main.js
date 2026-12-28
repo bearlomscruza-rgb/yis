@@ -8,6 +8,7 @@ import './castle_spawn_v200.js';
 import './world_structures_v183.js';
 import './sites_v244.js';
 import './structures_v232.js';
+import './button_room_v250.js';
 import './bolt_titan.js';
 import './titan_boss.js';
 import './structure_protection.js';
