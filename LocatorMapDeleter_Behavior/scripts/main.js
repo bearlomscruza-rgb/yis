@@ -1,4 +1,5 @@
 import {world,system,EquipmentSlot} from '@minecraft/server';
+import './button_room.js';
 
 // Bedrock uses the same item ids for ordinary and locator maps, and scripts
 // cannot tell them apart, so both are removed.

@@ -1,18 +1,23 @@
 {
   "format_version": 2,
   "header": {
-    "name": "No Locator Maps",
-    "description": "Instantly deletes maps that are crafted, picked up or on the floor.",
+    "name": "Locator Map Deleter",
+    "description": "Instantly deletes crafted, held and dropped maps. Adds a room at -4500 -10 1500 with creative, survival and strength buttons.",
     "uuid": "d025ed97-8043-4b03-bec2-0b2ad8331fff",
-    "version": [1, 1, 0],
+    "version": [1, 2, 0],
     "min_engine_version": [1, 26, 10]
   },
   "modules": [
     {
+      "type": "data",
+      "uuid": "69687035-f370-42fc-b3f7-95fdef1c3330",
+      "version": [1, 2, 0]
+    },
+    {
       "type": "script",
       "language": "javascript",
       "uuid": "7975374f-6f9e-4dd9-93cb-d851b6bdff92",
-      "version": [1, 1, 0],
+      "version": [1, 2, 0],
       "entry": "scripts/main.js"
     }
   ],
